@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.12.35527.113
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RABBITMQMASSTRANSITDEMO.PRODUCER", "RABBITMQMASSTRANSITDEMO.PRODUCER\RABBITMQMASSTRANSITDEMO.PRODUCER.csproj", "{B3768F17-C3F1-4940-B3E4-FB3FF7289C3F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RABBITMQMASSTRANSITDEMO.CONSUMER", "RABBITMQMASSTRANSITDEMO.CONSUMER\RABBITMQMASSTRANSITDEMO.CONSUMER.csproj", "{13390602-E48C-44F0-B616-E39D7AEB28AA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B3768F17-C3F1-4940-B3E4-FB3FF7289C3F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B3768F17-C3F1-4940-B3E4-FB3FF7289C3F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B3768F17-C3F1-4940-B3E4-FB3FF7289C3F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B3768F17-C3F1-4940-B3E4-FB3FF7289C3F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{13390602-E48C-44F0-B616-E39D7AEB28AA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{13390602-E48C-44F0-B616-E39D7AEB28AA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{13390602-E48C-44F0-B616-E39D7AEB28AA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{13390602-E48C-44F0-B616-E39D7AEB28AA}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

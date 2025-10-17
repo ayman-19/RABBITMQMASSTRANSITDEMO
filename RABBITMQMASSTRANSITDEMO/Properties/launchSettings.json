@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "RABBITMQMASSTRANSITDEMO": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
